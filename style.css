@@ -1,0 +1,657 @@
+*{
+    max-width: 1620px;
+  
+}
+.q{
+    background-color: #2DBC7C;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 40px 100px 100px 100px ;
+}
+.w{
+    display: flex;
+    justify-content: space-evenly;
+}
+.b{
+    color: blue;
+}
+.back{
+    background-color: #F5F4FF;
+    width: 100%;
+    height: 3300px;
+}
+.size{
+    font-size: 46px;
+}
+p{
+    color: #8682A7;
+}
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 22px;
+    color: #777;
+    font-size: 11px;
+}
+
+.but {
+    height: 33px;
+    width: 200px;
+    border: none;
+     border-radius: 0px  100px  5px 100px;
+    background: #6041f5;
+    color: white;
+    font-size: 9px;
+   
+}
+
+.cc{
+    width: 362px;
+    height: 33px;
+    background-color: #e9e6fa;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.ee{
+    border: none;
+    background-color:#e9e6fa ;
+}
+.e{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 100px;
+}
+.r{
+    display: flex;
+    justify-content: space-around;
+   
+}
+.t{
+border: 1px solid rgb(244, 244, 244);
+padding: 5px 40px;
+background-color: white;
+border-radius: 30px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.text{
+    text-align: center;
+    padding-top: 92px;
+}
+.qq{
+    display: flex;
+    border: 1px solid rgb(213, 213, 213);
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+.qqq{
+    display: flex;
+    gap: 20px;
+}
+.ww{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: -50px;
+}
+.mar{
+    margin-top: 200px;
+}
+.rr{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;
+}
+.rrr{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.marl{
+    margin-left: 30px;
+}
+.diss{
+    display: flex;
+    margin-top: 51px;
+    justify-content: space-between;
+}
+.mart{
+    margin-top: 150px;
+    margin-left: 90px;
+}
+.size1{
+    font-size: 36px;
+}
+.div{
+    width: 100%;
+    height: 595px;
+    background-color: #7967FF;
+    color: white;
+    display: flex;
+    
+
+}
+.alek{
+    background-color: rgb(244, 244, 244);
+    color: grey;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px 100px 10px 100px ;
+   
+    
+}
+.q1{
+    background-color: #2DBC7C;
+    color: white;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 10px 100px 10px 100px ;  
+}
+.o{
+   display: flex; 
+   align-items: center;
+   gap: 30px;
+}
+span{
+    color: #FFCF3C;
+}
+.marto{
+    margin-top: 70px;
+    margin-left: 200px;
+}
+.pp{
+    background-color: white;
+    border: none;
+    padding: 20px;
+    padding-bottom: 40px;
+    border-radius: 20px;
+}
+.aa{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.dd{
+     background-color: #EF584E;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 20px 100px 20px 100px ;
+}
+.f{
+    background-color: #EAE7FF;
+    width: 80%;
+    height: 620px;
+    margin-left: 150px;
+    margin-top: 150px;
+    border-radius: 30px 30px 240px 30px ;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+}
+.dd1{
+    background-color: #5B45FF;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 20px 100px 20px 100px ;
+}
+.martop{
+    margin-top: 50px;
+}
+.bor{
+    background-color: white;
+    padding: 40px 40px;
+    padding-right: 50px;
+    border: none;
+    border-radius: 15px;
+}
+.jus{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+.bor1{
+    background-color: white;
+    padding: 40px 40px;
+    padding-right: 130px;
+    border: none;
+    border-radius: 15px; 
+}
+.bor12{
+    background-color: white;
+    padding: 40px 40px;
+    padding-right: 160px;
+    border: none;
+    border-radius: 15px; 
+    margin-top: 20px; 
+}
+.bor2{
+  background-color: white;
+    padding: 40px 40px;
+    padding-right: 80px;
+    border: none;
+    border-radius: 15px; 
+    margin-top: 20px; 
+}
+.back1{
+     background-color: #F5F4FF;
+    width: 100%;
+    height: 2500px;
+}
+.q2{
+     background-color: #FFCF3C;
+    color: black;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 10px 100px 10px 100px ;  
+}
+.div1{
+     width: 100%;
+    height: 593px;
+    background-color: #EF6A62;
+    color: white;
+    display: flex;
+}
+.end{
+  width: 100%;
+    height: 100px;
+    background-color: #6D698C;
+   
+    display: flex;   
+}
+.pe{
+    color: #ABA8C5;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-left: 60px;
+}
+.ie{
+    display: flex;
+    align-items: center;
+    margin-left: 213px;
+    gap: 5px;
+}
+@media (max-width: 500px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        
+    }
+
+    
+   
+
+    
+
+     p {
+        font-size: 9px;
+    }
+
+    .w h3 {
+        display: none;
+    }
+
+    .q {
+        padding: 9px;
+        font-size: 9px;
+    }
+
+   
+
+    hr {
+        display: none;
+    }
+
+    .back {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .e {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .size {
+        font-size: 22px;
+      
+    }
+
+    .e p {
+        font-size: 11px;
+       
+    }
+
+    .e{
+        width: 100%;
+        height: auto;
+    }
+
+    .cc {
+        width: 100%;
+        height: 40px;
+        margin: auto;
+    }
+
+    .left {
+        width: 50%;
+        padding-left: 15px;
+        gap: 7px;
+    }
+
+    .left img {
+        width: 12px;
+    }
+
+    .ee {
+        width: 80%;
+        
+    }
+
+    .but {
+        width: 50%;
+        height: 40px;
+        font-size: 9px;
+        border-radius: 0 0 10px 35px;
+    }
+
+    
+    .r {
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 20px;
+    }
+
+    .t {
+        width: 100%;
+        padding: 8px 12px;
+        border-radius: 12px;
+    }
+
+    .t p {
+        font-size: 11px;
+    }
+
+    .t img {
+        width: 25px;
+        height: 25px;
+        
+    }
+
+    
+    .text {
+        padding: 35px 5px 10px;
+        text-align: center;
+    }
+
+    .text h1 {
+        font-size: 19px;
+        
+    }
+
+    .text p {
+        font-size: 11px;
+        
+    }
+
+    
+    .ww {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    .ww {
+        width: 100%;
+        height: auto;
+    }
+
+    .mar {
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .mar h4 {
+        font-size: 11px;
+      
+    }
+
+    .qqq {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .qq {
+        width: 100%;
+        padding: 15px;
+        font-size: 10px;
+        text-align: left;
+        margin: 0;
+    }
+
+    .mar h3 {
+        font-size: 11px;
+        
+    }
+
+    
+    .rr {
+        display: grid;
+        grid-template-columns:200px 200px;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .rr img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .rr p {
+        font-size: 10px;
+    }
+
+    
+    .diss {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .mart {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .size1 {
+        font-size: 20px;
+       
+    }
+
+    .diss {
+        width: 100%;
+        height: auto;
+    }
+
+    .rrr {
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .marl {
+        margin-left: 0;
+    }
+
+  
+    .div,
+    .div1 {
+        width: 100%;
+        height: auto;
+        padding: 20px 15px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .marto {
+        margin: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .marto .size {
+        font-size: 21px;
+    }
+
+    .div img,
+    .div1 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .o {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .alek {
+        width: 100%;
+        padding: 13px;
+    }
+
+    .q1,
+    .q2 {
+        width: 100%;
+        padding: 13px;
+    }
+
+   
+    .back1 {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .aa {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .pp {
+        width: 100%;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .pp img {
+        max-width: 100%;
+        height: auto;
+    }
+
+   
+    .f {
+        width: 100%;
+        height: auto;
+        margin: 30px 0;
+        padding: 20px 10px;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 25px;
+        gap: 20px;
+    }
+
+    .f img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .martop {
+        margin: 0;
+        text-align: center;
+    }
+
+    .jus {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .bor,
+    .bor1,
+    .bor2,
+    .bor12 {
+        width: 100%;
+        padding: 15px;
+        margin: 0;
+        border-radius: 12px;
+    }
+
+    .bor p,
+    .bor1 p,
+    .bor2 p,
+    .bor12 p {
+        font-size: 11px;
+       
+    }
+
+  
+    .end {
+        width: 100%;
+        height: auto;
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .pe {
+        margin: 0;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .ie {
+        margin: 0;
+        justify-content: center;
+      
+        gap: 10px;
+    }
+
+    .ie img {
+        max-width: 30px;
+        height: auto;
+    }
+
+    
+    img {
+        max-width: 100%;
+    }
+
+}
